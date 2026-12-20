@@ -71,10 +71,12 @@ p { margin: 0 0 16px; }
 /* Publications */
 .publication-note { margin: -4px 0 20px; color: var(--muted); font-size: 15px; }
 .pubgroup { margin: 24px 0 16px; color: var(--head); font-size: 19px; font-weight: 500; }
-.pub { display: grid; grid-template-columns: 190px minmax(0, 1fr); align-items: center; gap: 24px; margin: 0 0 30px; }
-.pub .thumb { position: relative; width: 100%; height: 122px; border: 1px solid var(--rule); border-radius: 5px; background: #fff; }
-.pub .thumb img { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: inherit; }
-.pub .venue { position: absolute; top: -8px; left: 8px; padding: 3px 8px; border-radius: 3px; background: var(--head); color: #fff; font: 600 11px/1.4 var(--ui-font); white-space: nowrap; }
+.pub { display: grid; grid-template-columns: clamp(180px, 29%, 206px) minmax(0, 1fr); align-items: center; gap: 24px; margin: 0 0 30px; }
+/* Let each figure set the frame height and keep its top edge clear of the venue. */
+.pub .thumb { position: relative; width: 100%; padding: 14px 2px 2px; border: 1px solid var(--rule); border-radius: 5px; background: #fff; }
+.pub .thumb img { display: block; width: 100%; height: auto; border-radius: 2px; }
+.pub .thumb img.dytok { aspect-ratio: 3 / 1; }
+.pub .venue { position: absolute; top: -10px; left: 8px; padding: 3px 8px; border-radius: 3px; background: var(--head); color: #fff; font: 600 11px/1.4 var(--ui-font); white-space: nowrap; }
 .pub .body { min-width: 0; }
 .pub .ptitle { color: #111; font-size: 19px; font-weight: 600; line-height: 1.3; }
 .pub .ptitle a { color: inherit; }
@@ -127,7 +129,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--r
   .section-nav { gap: 7px 14px; }
   h2 { font-size: 27px; margin-top: 32px; }
   .pub { grid-template-columns: minmax(0, 1fr); gap: 15px; margin-bottom: 32px; }
-  .pub .thumb { width: min(100%, 300px); height: auto; aspect-ratio: 1.9; }
+  .pub .thumb { width: min(100%, 300px); }
   .pub .ptitle { font-size: 19px; }
   .entry .row { align-items: flex-start; flex-direction: column; gap: 2px; }
 }
