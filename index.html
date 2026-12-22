@@ -48,7 +48,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <div class="page">
@@ -56,17 +56,18 @@
   <!-- ===================== Sidebar ===================== -->
   <aside class="sidebar">
     <img class="avatar" src="image/avatar.png" alt="Junjie Wang">
-    <h1 class="name">Junjie Wang <span class="cn">(王俊杰)</span></h1>
+    <h1 class="name">Junjie Wang <span class="cn" lang="zh-Hans">王俊杰</span></h1>
     <div class="tagline"><img class="hitlogo" src="image/logos/hit.gif" alt="HIT" height="28">Ph.D. Student @ HITSZ</div>
     <ul class="social">
-      <li><i class="fa-solid fa-location-dot"></i>Shenzhen, China</li>
-      <li><a href="mailto:jjwanghz@stu.hit.edu.cn"><i class="fa-solid fa-envelope"></i>Email</a></li>
-      <li><a href="https://github.com/xiaomoguhz" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>GitHub</a></li>
-      <li><a href="https://scholar.google.com.hk/citations?user=q60ZlP8AAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap"></i>Google Scholar</a></li>
-      <li><i class="fa-brands fa-weixin"></i>WeChat: xiaomoguhzz</li>
+      <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Shenzhen, China</li>
+      <li><a href="mailto:jjwanghz@stu.hit.edu.cn"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a></li>
+      <li><a href="https://github.com/xiaomoguhz" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></li>
+      <li><a href="https://scholar.google.com.hk/citations?user=q60ZlP8AAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>Google Scholar</a></li>
+      <li><i class="fa-brands fa-weixin" aria-hidden="true"></i>WeChat: xiaomoguhzz</li>
     </ul>
     <nav class="section-nav" aria-label="Page sections">
       <a href="#about">About</a>
+      <a href="#news">News</a>
       <a href="#experience">Experience</a>
       <a href="#publications">Publications</a>
       <a href="#honors">Honors</a>
@@ -79,35 +80,35 @@
     <!-- About -->
     <h2 id="about">About</h2>
     <p>
-      I am Junjie Wang, a Ph.D. student in Computer Science at Harbin Institute of Technology, Shenzhen.
-      I am co-advised by <a href="https://zhuotaotian.github.io/" target="_blank" rel="noopener">Prof. Zhuotao Tian</a>
+      I am a Ph.D. student in Computer Science at Harbin Institute of Technology, Shenzhen, co-advised by <a href="https://zhuotaotian.github.io/" target="_blank" rel="noopener">Prof. Zhuotao Tian</a>
       and <a href="https://homepage.hit.edu.cn/chenbin2020" target="_blank" rel="noopener">Prof. Bin Chen</a>.
-      My research focuses on multimodal understanding and generation, multimodal visual perception, and efficient reasoning for large models.
-      I have worked as a research intern at ByteDance (TikTok) and Kling AI, where I studied image and video generation agents,
+    </p>
+    <p>
+      I study <strong>multimodal understanding and generation</strong>, visual perception, and efficient reasoning for large models.
+      At ByteDance (TikTok) and Kling AI, I worked on image and video generation agents,
       multimodal LLM distillation, and vision-encoder post-training.
     </p>
     <p class="hiring">
-      I expect to graduate in <strong>2027</strong> and am actively seeking industrial research positions.
-      If you are interested, please feel free to reach out via <a href="mailto:jjwanghz@stu.hit.edu.cn">email</a> or WeChat (<strong>xiaomoguhzz</strong>).
+      I expect to graduate in <strong>2027</strong> and am seeking research roles in industry. Contact me by <a href="mailto:jjwanghz@stu.hit.edu.cn">email</a> or WeChat (<strong>xiaomoguhzz</strong>).
     </p>
 
     <!-- News -->
     <h2 id="news">Recent News</h2>
     <div class="news">
-      <p>Our papers <a href="#rekey"><strong>ReKey</strong></a> and <strong>Think Less, Evolve Better</strong> have been accepted to ICLR 2027. <span class="date">(Dec 2026)</span></p>
-      <p class="news-highlight"><a href="#gdeclip"><strong>Generalized Decoupled Learning for Enhancing Open-Vocabulary Dense Perception (GDeCLIP)</strong></a> has been accepted to <strong>TPAMI 2026</strong>. <span class="date">(Oct 2026)</span></p>
-      <p>Our paper <strong>Learning Semantic Consistency for Open-Vocabulary Dense Perception</strong> was accepted for a poster presentation at NeurIPS 2026. <span class="date">(Sep 2026)</span></p>
-      <p>Our paper <strong>DyRef</strong> (Scaling Multi-Reference Image Generation) is accepted by ECCV 2026 (Oral). <span class="date">(Jun 2026)</span></p>
+      <p><time class="date" datetime="2026-12">Dec 2026</time> <span><a href="#rekey"><strong>ReKey</strong></a> and <strong>Think Less, Evolve Better</strong> were accepted at ICLR 2027.</span></p>
+      <p><time class="date" datetime="2026-10">Oct 2026</time> <span><a href="#gdeclip"><strong>GDeCLIP</strong></a> was accepted by IEEE TPAMI.</span></p>
+      <p><time class="date" datetime="2026-09">Sep 2026</time> <span><strong>Learning Semantic Consistency for Open-Vocabulary Dense Perception</strong> was accepted as a poster at NeurIPS 2026.</span></p>
+      <p><time class="date" datetime="2026-06">Jun 2026</time> <span><a href="#dyref"><strong>DyRef</strong></a> was selected for an oral presentation at ECCV 2026.</span></p>
       <details class="older-news">
         <summary>Earlier news</summary>
-        <p>Our paper <strong>R³-Bench / R³-Refiner</strong> is accepted by ICML 2026. <span class="date">(May 2026)</span></p>
-        <p>Joined Kling AI as a research intern. <span class="date">(Apr 2026)</span></p>
-        <p>Our paper <strong>Efficient Reasoning with Balanced Thinking</strong> is accepted by ICLR 2026. <span class="date">(Jan 2026)</span></p>
-        <p>Our paper <strong>DyToK</strong> is accepted by NeurIPS 2025. <span class="date">(Sep 2025)</span></p>
-        <p>Joined ByteDance (TikTok) as a research intern. <span class="date">(Sep 2025)</span></p>
-        <p>Our paper <strong>CalibCLIP</strong> is accepted by ACM MM 2025 (Oral). <span class="date">(Jul 2025)</span></p>
-        <p>Our paper <strong>DeCLIP</strong> is accepted by CVPR 2025. <span class="date">(Feb 2025)</span></p>
-        <p>Our paper <strong>OV-DQUO</strong> is accepted by AAAI 2025. <span class="date">(Dec 2024)</span></p>
+        <p><time class="date" datetime="2026-05">May 2026</time> <span><a href="#r3bench"><strong>R³-Bench / R³-Refiner</strong></a> was accepted at ICML 2026.</span></p>
+        <p><time class="date" datetime="2026-04">Apr 2026</time> <span>Joined Kling AI as a research intern.</span></p>
+        <p><time class="date" datetime="2026-01">Jan 2026</time> <span><a href="#ebt"><strong>Efficient Reasoning with Balanced Thinking</strong></a> was accepted at ICLR 2026.</span></p>
+        <p><time class="date" datetime="2025-09">Sep 2025</time> <span><a href="#dytok"><strong>DyToK</strong></a> was accepted at NeurIPS 2025.</span></p>
+        <p><time class="date" datetime="2025-09">Sep 2025</time> <span>Joined ByteDance (TikTok) as a research intern.</span></p>
+        <p><time class="date" datetime="2025-07">Jul 2025</time> <span><a href="#calibclip"><strong>CalibCLIP</strong></a> was selected for an oral presentation at ACM MM 2025.</span></p>
+        <p><time class="date" datetime="2025-02">Feb 2025</time> <span><a href="#declip"><strong>DeCLIP</strong></a> was accepted at CVPR 2025.</span></p>
+        <p><time class="date" datetime="2024-12">Dec 2024</time> <span><a href="#ovdquo"><strong>OV-DQUO</strong></a> was accepted at AAAI 2025.</span></p>
       </details>
     </div>
 
@@ -126,7 +127,7 @@
     </div>
     <div class="entry">
       <div class="row">
-        <span class="org"><img class="orglogo" src="image/logos/bytedance.svg" alt="ByteDance" height="26">ByteDance, TikTok</span>
+        <span class="org"><img class="orglogo" src="image/logos/bytedance.svg" alt="" width="24" height="24">ByteDance, TikTok</span>
         <span class="date">2025.09 – 2026.04</span>
       </div>
       <div class="row role"><span>Research Intern</span><span class="supervision">Supervised by <a href="https://lxtgh.github.io/" target="_blank" rel="noopener">Xiangtai Li</a> and <a href="https://guangcan.tech/" target="_blank" rel="noopener">Guangcan Mai</a></span></div>
@@ -139,10 +140,11 @@
     <!-- Publications -->
     <h2 id="publications">Publications</h2>
 
-    <div class="pubgroup">Multimodal Understanding &amp; Generation</div>
+    <h3 class="pubgroup">Multimodal Understanding &amp; Generation</h3>
     <div class="pub" id="rekey">
-      <div class="thumb"><img loading="lazy" src="image/papers/rekey.png" width="980" height="628" alt="ReKey keyframe reflection and correction workflow"><span class="venue">ICLR 2027</span></div>
+      <div class="thumb"><img loading="lazy" src="image/papers/rekey.png" width="980" height="628" alt="ReKey keyframe reflection and correction workflow"></div>
       <div class="body">
+        <span class="venue">ICLR 2027</span>
         <div class="ptitle"><a href="https://openreview.net/forum?id=YWi98AoEac" target="_blank" rel="noopener">ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation</a></div>
         <div class="authors"><span title="Co-first author">Lou X*</span>, <span class="me" title="Co-first author">Wang J*</span>, Tao X, Tian Z, et al.</div>
         <div class="links">
@@ -150,9 +152,10 @@
         </div>
       </div>
     </div>
-    <div class="pub">
-      <div class="thumb"><img loading="lazy" src="image/papers/r3bench.png" width="1104" height="425" alt="R3-Bench"><span class="venue">ICML 2026</span></div>
+    <div class="pub" id="r3bench">
+      <div class="thumb"><img loading="lazy" src="image/papers/r3bench.png" width="1104" height="425" alt="R3-Bench"></div>
       <div class="body">
+        <span class="venue">ICML 2026</span>
         <div class="ptitle"><a href="https://arxiv.org/abs/2605.19639" target="_blank" rel="noopener">Benchmarking and Evolving Reason-Reflect-Rectify for Reflective Visual Generation</a></div>
         <div class="authors"><span class="me">Wang J*</span>, Lou X*, Tian Z, et al.</div>
         <div class="links">
@@ -161,9 +164,10 @@
           <a class="stars-link" href="https://github.com/xiaomoguhz/R3-Bench" target="_blank" rel="noopener" aria-label="R3-Bench stars on GitHub"><img src="https://img.shields.io/github/stars/xiaomoguhz/R3-Bench?style=social&amp;label=Stars&amp;cacheSeconds=3600" alt="GitHub stars" height="20"></a></div>
       </div>
     </div>
-    <div class="pub">
-      <div class="thumb"><img loading="lazy" src="image/papers/mrig.png" width="793" height="441" alt="DyRef"><span class="venue">ECCV 2026 (Oral)</span></div>
+    <div class="pub" id="dyref">
+      <div class="thumb"><img loading="lazy" src="image/papers/mrig.png" width="793" height="441" alt="DyRef"></div>
       <div class="body">
+        <span class="venue">ECCV 2026 (Oral)</span>
         <div class="ptitle"><a href="https://arxiv.org/abs/2606.26947" target="_blank" rel="noopener">Scaling Multi-Reference Image Generation with Dynamic Reward Optimization</a></div>
         <div class="authors">Huang W, <span class="me">Wang J</span>, Tian Z, et al.</div>
         <div class="links">
@@ -173,21 +177,23 @@
       </div>
     </div>
 
-    <div class="pubgroup">Multimodal Visual Perception</div>
-    <div class="pub pub-featured" id="gdeclip">
-      <div class="thumb"><img loading="lazy" src="image/papers/gdeclip.webp" width="1100" height="672" alt="GDeCLIP results on 2D, 3D, video and pose estimation tasks"><span class="venue">TPAMI 2026</span></div>
+    <h3 class="pubgroup">Multimodal Visual Perception</h3>
+    <div class="pub" id="gdeclip">
+      <div class="thumb"><img loading="lazy" src="image/papers/gdeclip.webp" width="1100" height="672" alt="GDeCLIP results on 2D, 3D, video and pose estimation tasks"></div>
       <div class="body">
+        <span class="venue">TPAMI 2026 · Accepted</span>
         <div class="ptitle"><a href="https://arxiv.org/abs/2508.11256" target="_blank" rel="noopener">Generalized Decoupled Learning for Enhancing Open-Vocabulary Dense Perception</a></div>
         <div class="authors"><span class="me">Wang J</span>, Chen K, Li Y, Chen B, Zhao H, Qi X, Tian Z.</div>
-        <div class="links"><span class="pub-status">Accepted</span>
+        <div class="links">
           <a href="https://arxiv.org/abs/2508.11256" target="_blank" rel="noopener">Paper</a>
           <a href="https://github.com/xiaomoguhz/DeCLIP" target="_blank" rel="noopener">Code</a>
           <a class="stars-link" href="https://github.com/xiaomoguhz/DeCLIP" target="_blank" rel="noopener" aria-label="DeCLIP stars on GitHub"><img src="https://img.shields.io/github/stars/xiaomoguhz/DeCLIP?style=social&amp;label=Stars&amp;cacheSeconds=3600" alt="GitHub stars" height="20"></a></div>
       </div>
     </div>
-    <div class="pub">
-      <div class="thumb"><img loading="lazy" src="image/papers/declip.png" width="1100" height="471" alt="DeCLIP"><span class="venue">CVPR 2025</span></div>
+    <div class="pub" id="declip">
+      <div class="thumb"><img loading="lazy" src="image/papers/declip.png" width="1100" height="471" alt="DeCLIP"></div>
       <div class="body">
+        <span class="venue">CVPR 2025</span>
         <div class="ptitle"><a href="https://arxiv.org/abs/2505.04410" target="_blank" rel="noopener">DeCLIP: Decoupled Learning for Open-Vocabulary Dense Perception</a></div>
         <div class="authors"><span class="me">Wang J</span>, Chen B, Tian Z, et al.</div>
         <div class="links">
@@ -196,9 +202,10 @@
           <a class="stars-link" href="https://github.com/xiaomoguhz/DeCLIP" target="_blank" rel="noopener" aria-label="DeCLIP stars on GitHub"><img src="https://img.shields.io/github/stars/xiaomoguhz/DeCLIP?style=social&amp;label=Stars&amp;cacheSeconds=3600" alt="GitHub stars" height="20"></a></div>
       </div>
     </div>
-    <div class="pub">
-      <div class="thumb"><img loading="lazy" src="image/papers/ovdquo.png" width="1100" height="586" alt="OV-DQUO"><span class="venue">AAAI 2025</span></div>
+    <div class="pub" id="ovdquo">
+      <div class="thumb"><img loading="lazy" src="image/papers/ovdquo.png" width="1100" height="586" alt="OV-DQUO"></div>
       <div class="body">
+        <span class="venue">AAAI 2025</span>
         <div class="ptitle"><a href="https://arxiv.org/abs/2405.17913" target="_blank" rel="noopener">OV-DQUO: Open-Vocabulary DETR with Denoising Text Query Training and Open-World Unknown Objects Supervision</a></div>
         <div class="authors"><span class="me">Wang J</span>, Chen B, Kang B, et al.</div>
         <div class="links">
@@ -207,9 +214,10 @@
           <a class="stars-link" href="https://github.com/xiaomoguhz/OV-DQUO" target="_blank" rel="noopener" aria-label="OV-DQUO stars on GitHub"><img src="https://img.shields.io/github/stars/xiaomoguhz/OV-DQUO?style=social&amp;label=Stars&amp;cacheSeconds=3600" alt="GitHub stars" height="20"></a></div>
       </div>
     </div>
-    <div class="pub">
-      <div class="thumb"><img loading="lazy" src="image/papers/calibclip.png" width="1105" height="632" alt="CalibCLIP"><span class="venue">ACM MM 2025 (Oral)</span></div>
+    <div class="pub" id="calibclip">
+      <div class="thumb"><img loading="lazy" src="image/papers/calibclip.png" width="1105" height="632" alt="CalibCLIP"></div>
       <div class="body">
+        <span class="venue">ACM MM 2025 (Oral)</span>
         <div class="ptitle"><a href="https://arxiv.org/abs/2510.05586" target="_blank" rel="noopener">CalibCLIP: Contextual Calibration of Dominant Semantics for Text-Driven Image Retrieval</a></div>
         <div class="authors">Kang B, Chen B, <span class="me">Wang J</span>, Tian Z, et al.</div>
         <div class="links">
@@ -217,10 +225,11 @@
       </div>
     </div>
 
-    <div class="pubgroup">Efficient Reasoning &amp; Inference</div>
-    <div class="pub">
-      <div class="thumb"><img class="dytok" loading="lazy" src="image/papers/dytok.png" width="997" height="291" alt="DyToK"><span class="venue">NeurIPS 2025</span></div>
+    <h3 class="pubgroup">Efficient Reasoning &amp; Inference</h3>
+    <div class="pub" id="dytok">
+      <div class="thumb"><img class="dytok" loading="lazy" src="image/papers/dytok.png" width="997" height="291" alt="DyToK"></div>
       <div class="body">
+        <span class="venue">NeurIPS 2025</span>
         <div class="ptitle"><a href="https://arxiv.org/abs/2512.06866" target="_blank" rel="noopener">Less Is More, but Where? Dynamic Token Compression via LLM-Guided Keyframe Prior</a></div>
         <div class="authors">Li Y, <span class="me">Wang J</span>, Tian Z, et al.</div>
         <div class="links">
@@ -229,9 +238,10 @@
           <a class="stars-link" href="https://github.com/yu-lin-li/DyToK" target="_blank" rel="noopener" aria-label="DyToK stars on GitHub"><img src="https://img.shields.io/github/stars/yu-lin-li/DyToK?style=social&amp;label=Stars&amp;cacheSeconds=3600" alt="GitHub stars" height="20"></a></div>
       </div>
     </div>
-    <div class="pub">
-      <div class="thumb"><img loading="lazy" src="image/papers/ebt.png" width="1100" height="585" alt="ReBalance"><span class="venue">ICLR 2026</span></div>
+    <div class="pub" id="ebt">
+      <div class="thumb"><img loading="lazy" src="image/papers/ebt.png" width="1100" height="585" alt="ReBalance"></div>
       <div class="body">
+        <span class="venue">ICLR 2026</span>
         <div class="ptitle"><a href="https://arxiv.org/abs/2603.12372" target="_blank" rel="noopener">Efficient Reasoning with Balanced Thinking</a></div>
         <div class="authors">Li Y, <span class="me">Wang J</span>, Tian Z, et al.</div>
         <div class="links">
@@ -256,5 +266,27 @@
 
   </main>
 </div>
+
+<script>
+  const links = Array.from(document.querySelectorAll('.section-nav a'));
+  const headings = links.map(link => document.querySelector(link.hash));
+  let activeLink;
+
+  function updateSection() {
+    const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    let index = headings.length - 1;
+    while (!atEnd && index > 0 && headings[index].getBoundingClientRect().top > 120) index--;
+    if (activeLink === links[index]) return;
+    activeLink?.removeAttribute('aria-current');
+    activeLink = links[index];
+    activeLink.setAttribute('aria-current', 'location');
+  }
+
+  updateSection();
+  window.addEventListener('scroll', updateSection, { passive: true });
+  window.addEventListener('resize', updateSection);
+  window.addEventListener('pageshow', updateSection);
+  document.querySelector('.older-news').addEventListener('toggle', updateSection);
+</script>
 </body>
 </html>
