@@ -104,14 +104,15 @@ ul.bul li::marker { color: #7897a8; font-size: .82em; }
 .entry .bul { margin-top: 11px; font-size: 17px; line-height: 1.5; }
 
 /* Publications */
-.pubgroup { margin: 30px 0 20px; color: #304e66; font: 600 15px/1.5 var(--ui-font); }
+.pubgroup { margin: 30px 0 24px; color: #304e66; font: 600 15px/1.5 var(--ui-font); }
 #publications + .pubgroup { margin-top: 20px; }
 .pub { display: grid; grid-template-columns: clamp(176px, 28%, 205px) minmax(0, 1fr); align-items: center; gap: 24px; margin-bottom: 26px; }
-.pub .thumb { padding: 4px; border: 1px solid var(--rule); border-radius: 4px; }
+/* The upper inset keeps the venue badge clear of the figure. */
+.pub .thumb { position: relative; width: 100%; padding: 14px 2px 2px; border: 1px solid var(--rule); border-radius: 5px; background: #fff; }
 .pub .thumb img { display: block; width: 100%; height: auto; border-radius: 2px; }
 .pub .thumb img.dytok { aspect-ratio: 3 / 1; }
 .pub .body { min-width: 0; }
-.pub .venue { display: block; margin-bottom: 5px; color: var(--link); font: 650 12px/1.4 var(--ui-font); letter-spacing: .025em; }
+.pub .venue { position: absolute; top: -10px; left: 8px; padding: 3px 8px; border-radius: 3px; background: var(--head); color: #fff; font: 600 11px/1.4 var(--ui-font); white-space: nowrap; }
 .pub .ptitle { color: #162e44; font-size: 20px; font-weight: 600; line-height: 1.22; letter-spacing: -.12px; text-wrap: pretty; }
 .pub .ptitle a { color: inherit; }
 .pub .authors { margin-top: 5px; color: var(--muted); font-size: 16px; line-height: 1.4; }
@@ -163,7 +164,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--r
   .entry .bul { font-size: 16px; }
   .supervision { font-size: 15px; }
   .pubgroup { font-size: 14px; }
-  .pub { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .pub { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .pub .thumb { grid-row: 2; }
   .pub .ptitle { font-size: 19px; }
   .pub .links { column-gap: 18px; }
