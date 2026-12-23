@@ -7,7 +7,6 @@
   --muted: #5f6f7f;
   --link: #106c86;
   --rule: #dae4ea;
-  --ui-font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -43,7 +42,7 @@ strong, b { color: var(--head); font-weight: 600; }
 .sidebar .name .cn { display: block; margin-top: 6px; font-size: 17px; font-weight: 400; color: var(--muted); letter-spacing: .14em; }
 .sidebar .tagline { display: flex; align-items: center; gap: 8px; margin: 16px 0 14px; font-size: 17px; }
 .sidebar .hitlogo { height: 24px; width: auto; }
-.social { list-style: none; padding: 0; margin: 16px 0 0; font-family: var(--ui-font); font-size: 13px; }
+.social { list-style: none; padding: 0; margin: 16px 0 0; font-size: 13px; }
 .social li { margin: 9px 0; color: var(--muted); }
 .social li i { width: 18px; margin-right: 7px; text-align: center; color: #547087; }
 .social a { color: var(--head); }
@@ -57,7 +56,7 @@ strong, b { color: var(--head); font-weight: 600; }
   margin-top: 20px;
   padding-top: 14px;
 }
-.section-nav a { font: 500 14px/2.18 var(--ui-font); color: var(--muted); }
+.section-nav a { font-size: 14px; font-weight: 500; line-height: 2.18; color: var(--muted); }
 .section-nav a[aria-current], .section-nav a:hover { color: var(--link); text-decoration: none; }
 .section-nav a[aria-current] { font-weight: 650; }
 
@@ -79,14 +78,14 @@ h2:first-of-type { margin-top: 0; }
 p { margin: 0 0 12px; }
 .content > p { text-wrap: pretty; }
 .hiring { margin: 18px 0 0; padding: 3px 0 3px 14px; border-left: 2px solid #4c98aa; font-size: 17px; }
-.date { white-space: nowrap; color: var(--muted); font: 500 12.5px/1.5 var(--ui-font); font-variant-numeric: tabular-nums; }
+.date { white-space: nowrap; color: var(--muted); font-size: 12.5px; font-weight: 500; line-height: 1.5; font-variant-numeric: tabular-nums; }
 
 /* News */
 .news { font-size: 17px; }
 .news p { display: grid; align-items: baseline; grid-template-columns: 76px 1fr; gap: 14px; margin: 10px 0; line-height: 1.45; }
 .news a strong { color: inherit; }
 .older-news { margin-top: 13px; }
-.older-news summary { width: fit-content; color: var(--link); cursor: pointer; font: 500 13px/1.85 var(--ui-font); }
+.older-news summary { width: fit-content; color: var(--link); cursor: pointer; font-size: 13px; font-weight: 500; line-height: 1.85; }
 .older-news summary::marker { font-size: .78em; }
 .older-news summary:hover { color: var(--head); }
 
@@ -104,7 +103,7 @@ ul.bul li::marker { color: #7897a8; font-size: .82em; }
 .entry .bul { margin-top: 11px; font-size: 17px; line-height: 1.5; }
 
 /* Publications */
-.pubgroup { margin: 30px 0 24px; color: #304e66; font: 600 15px/1.5 var(--ui-font); }
+.pubgroup { margin: 30px 0 24px; color: #304e66; font-size: 15px; font-weight: 600; line-height: 1.5; }
 #publications + .pubgroup { margin-top: 20px; }
 .pub { display: grid; grid-template-columns: clamp(176px, 28%, 205px) minmax(0, 1fr); align-items: center; gap: 24px; margin-bottom: 26px; }
 /* The upper inset keeps the venue badge clear of the figure. */
@@ -112,12 +111,12 @@ ul.bul li::marker { color: #7897a8; font-size: .82em; }
 .pub .thumb img { display: block; width: 100%; height: auto; border-radius: 2px; }
 .pub .thumb img.dytok { aspect-ratio: 3 / 1; }
 .pub .body { min-width: 0; }
-.pub .venue { position: absolute; top: -10px; left: 8px; padding: 3px 8px; border-radius: 3px; background: var(--head); color: #fff; font: 600 11px/1.4 var(--ui-font); white-space: nowrap; }
+.pub .venue { position: absolute; top: -10px; left: 8px; padding: 3px 8px; border-radius: 3px; background: var(--head); color: #fff; font-size: 11px; font-weight: 600; line-height: 1.4; white-space: nowrap; }
 .pub .ptitle { color: #162e44; font-size: 20px; font-weight: 600; line-height: 1.22; letter-spacing: -.12px; text-wrap: pretty; }
 .pub .ptitle a { color: inherit; }
 .pub .authors { margin-top: 5px; color: var(--muted); font-size: 16px; line-height: 1.4; }
 .pub .authors .me { color: var(--ink); font-weight: 600; }
-.pub .links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font: 500 13px/1.4 var(--ui-font); }
+.pub .links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font-size: 13px; font-weight: 500; line-height: 1.4; }
 .pub .links a { display: inline-flex; align-items: center; min-height: 24px; }
 .stars-link { margin-left: -5px; }
 .stars-link img { display: block; height: 18px; }
