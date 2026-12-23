@@ -116,9 +116,8 @@ ul.bul li::marker { color: #7897a8; font-size: .82em; }
 .pub .ptitle a { color: inherit; }
 .pub .authors { margin-top: 5px; color: var(--muted); font-size: 16px; line-height: 1.4; }
 .pub .authors .me { color: var(--ink); font-weight: 600; }
-.pub .links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font-size: 13px; font-weight: 500; line-height: 1.4; }
+.pub .links { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 8px; font-size: 13px; font-weight: 500; line-height: 1.4; }
 .pub .links a { display: inline-flex; align-items: center; min-height: 24px; }
-.stars-link { margin-left: -5px; }
 .stars-link img { display: block; height: 18px; }
 footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; }
 
@@ -166,7 +165,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--r
   .pub { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .pub .thumb { grid-row: 2; }
   .pub .ptitle { font-size: 19px; }
-  .pub .links { column-gap: 18px; }
+  .pub .links { column-gap: 16px; }
 }
 
 @media (max-width: 365px) {
